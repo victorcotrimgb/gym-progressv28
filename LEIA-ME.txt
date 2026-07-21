@@ -1,0 +1,12 @@
+GYM PROGRESS - V28
+
+Correção do ícone:
+- Logo reduzido para uma área segura maior.
+- Mais margem ao redor do texto e símbolo.
+- Removido o purpose "maskable" do manifest para evitar corte agressivo no Samsung/Android.
+
+Para atualizar o ícone:
+1. Publique os novos arquivos no GitHub Pages.
+2. Desinstale o PWA antigo.
+3. Limpe o cache/dados do site no Chrome.
+4. Abra o site novamente e instale o PWA.
